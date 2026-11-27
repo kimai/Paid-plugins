@@ -1,0 +1,79 @@
+name: Bug report
+description: Create a bug-report to help us improve our commercial Kimai plugins
+labels: [ "bug" ]
+body:
+    -   type: markdown
+        attributes:
+            value: |
+                Thank you for reporting an issue! This form will guide you to help us getting the most important details.
+    -   type: dropdown
+        id: plugin
+        attributes:
+            label: Which Plugin is this about?
+            options:
+                - "Audit logs"
+                - "Custom content"
+                - "Custom fields"
+                - "Customer Portal"
+                - "Expenses"
+                - "Invoicing+"
+                - "Kiosk mode"
+                - "Task Management"
+                - "Translations"
+                - "Work Contract"
+                - "Fail2Ban"
+                - "Custom CSS"
+                - "Importer"
+        validations:
+            required: true
+    -   type: textarea
+        id: what-happened
+        attributes:
+            label: Describe the issue
+            description: "Tell us what you see! Include the steps necessary to reproduce the behavior (e.g. go to, scroll down and click here ...). Include screenshots and logs if available."
+            placeholder: ...
+        validations:
+            required: true
+    -   type: input
+        id: plugin-version
+        attributes:
+            label: Plugin version
+            description: Which version of the Plugin are you using (see System → Plugins)
+            placeholder: 1.xx.x or 2.xx.x
+        validations:
+            required: true
+    -   type: input
+        id: kimai-version
+        attributes:
+            label: Kimai version
+            description: Which version of Kimai are you running (see System → Doctor)
+            placeholder: 1.xx.x or 2.xx.x
+        validations:
+            required: true
+    -   type: dropdown
+        id: installation
+        attributes:
+            label: How do you run Kimai?
+            options:
+                - Virtual Server or alike
+                - KIMAI CLOUD
+                - Docker
+                - Synology
+                - Plesk
+                - Shared-Hosting
+                - Other (please mention below)
+        validations:
+            required: true
+    -   type: dropdown
+        id: php
+        attributes:
+            label: Which PHP version are you using?
+            options:
+                - "8.5"
+                - "8.4"
+                - "8.3"
+                - "8.2"
+                - Unknown
+                - Other (please mention below)
+        validations:
+            required: true
